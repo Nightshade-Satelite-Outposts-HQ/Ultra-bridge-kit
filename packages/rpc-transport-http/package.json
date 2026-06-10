@@ -82,7 +82,7 @@
     },
     "devDependencies": {
         "tinybench": "^6.0.2",
-        "undici": "^8.3.0",
+        "undici": "^8.4.1",
         "zx": "^8.8.5"
     },
     "peerDependencies": {
